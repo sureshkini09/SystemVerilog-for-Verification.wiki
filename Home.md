@@ -174,5 +174,3 @@ endmodule
 - `clocking blocks` synchronize signals.
 - **Real-world protocols** like AXI, I2C, and SPI use interfaces for cleaner testbenches.
 
-Would you like an example of a **UVM (Universal Verification Methodology) testbench** using interfaces?
-
